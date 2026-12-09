@@ -26,6 +26,17 @@ A manual end-to-end check of every endpoint:
 python scripts/smoke.py
 ```
 
+## Deploy to Render
+
+The root `render.yaml` defines a free Python web service, production settings, a
+generated `SESSION_SECRET`, and an `/api/health` check. In Render, choose **New >
+Blueprint**, connect this GitHub repository, and apply the `mandisetu` service.
+
+Render's free service sleeps after 15 minutes without traffic and can take about a
+minute to wake. Its filesystem is ephemeral, so in-memory sessions and order data
+can reset when the service sleeps, restarts, or redeploys. The free tier is intended
+for demos, not production workloads.
+
 Optional keys (see `.env.example`) — the app runs fully without both:
 
 | Variable | Effect when set |
