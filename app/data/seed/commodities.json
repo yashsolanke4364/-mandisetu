@@ -1,0 +1,167 @@
+[
+  {
+    "id": "onion",
+    "name_en": "Onion",
+    "names": {"hi": "प्याज", "mr": "कांदा", "pa": "ਪਿਆਜ਼", "bn": "পেঁয়াজ", "te": "ఉల్లిపాయ"},
+    "group": "vegetable",
+    "unit": "quintal",
+    "grades": ["Grade A", "Medium", "Small"],
+    "perishability": "medium",
+    "typical_shelf_life_days": 60,
+    "transit_loss_pct": 3.5
+  },
+  {
+    "id": "tomato",
+    "name_en": "Tomato",
+    "names": {"hi": "टमाटर", "mr": "टोमॅटो", "pa": "ਟਮਾਟਰ", "bn": "টমেটো", "te": "టమాటా"},
+    "group": "vegetable",
+    "unit": "quintal",
+    "grades": ["Grade A", "Medium", "Local"],
+    "perishability": "high",
+    "typical_shelf_life_days": 7,
+    "transit_loss_pct": 6.0
+  },
+  {
+    "id": "potato",
+    "name_en": "Potato",
+    "names": {"hi": "आलू", "mr": "बटाटा", "pa": "ਆਲੂ", "bn": "আলু", "te": "బంగాళాదుంప"},
+    "group": "vegetable",
+    "unit": "quintal",
+    "grades": ["Grade A", "Medium", "Small"],
+    "perishability": "medium",
+    "typical_shelf_life_days": 90,
+    "transit_loss_pct": 3.0
+  },
+  {
+    "id": "green-chilli",
+    "name_en": "Green Chilli",
+    "names": {"hi": "हरी मिर्च", "mr": "हिरवी मिरची", "pa": "ਹਰੀ ਮਿਰਚ", "bn": "কাঁচা লঙ্কা", "te": "పచ్చిమిర్చి"},
+    "group": "vegetable",
+    "unit": "quintal",
+    "grades": ["Grade A", "Medium", "Local"],
+    "perishability": "high",
+    "typical_shelf_life_days": 10,
+    "transit_loss_pct": 6.5
+  },
+  {
+    "id": "banana",
+    "name_en": "Banana",
+    "names": {"hi": "केला", "mr": "केळी", "pa": "ਕੇਲਾ", "bn": "কলা", "te": "అరటి"},
+    "group": "fruit",
+    "unit": "quintal",
+    "grades": ["Grade A", "Medium", "Local"],
+    "perishability": "high",
+    "typical_shelf_life_days": 10,
+    "transit_loss_pct": 5.5
+  },
+  {
+    "id": "wheat",
+    "name_en": "Wheat",
+    "names": {"hi": "गेहूँ", "mr": "गहू", "pa": "ਕਣਕ", "bn": "গম", "te": "గోధుమ"},
+    "group": "cereal",
+    "unit": "quintal",
+    "grades": ["FAQ", "Grade A", "Local"],
+    "perishability": "low",
+    "typical_shelf_life_days": 365,
+    "transit_loss_pct": 1.0
+  },
+  {
+    "id": "paddy",
+    "name_en": "Paddy (Dhan)",
+    "names": {"hi": "धान", "mr": "भात", "pa": "ਝੋਨਾ", "bn": "ধান", "te": "వరి"},
+    "group": "cereal",
+    "unit": "quintal",
+    "grades": ["FAQ", "Grade A", "Local"],
+    "perishability": "low",
+    "typical_shelf_life_days": 300,
+    "transit_loss_pct": 1.2
+  },
+  {
+    "id": "maize",
+    "name_en": "Maize",
+    "names": {"hi": "मक्का", "mr": "मका", "pa": "ਮੱਕੀ", "bn": "ভুট্টা", "te": "మొక్కజొన్న"},
+    "group": "cereal",
+    "unit": "quintal",
+    "grades": ["FAQ", "Grade A", "Local"],
+    "perishability": "low",
+    "typical_shelf_life_days": 270,
+    "transit_loss_pct": 1.2
+  },
+  {
+    "id": "soybean",
+    "name_en": "Soybean",
+    "names": {"hi": "सोयाबीन", "mr": "सोयाबीन", "pa": "ਸੋਇਆਬੀਨ", "bn": "সয়াবিন", "te": "సోయాబీన్"},
+    "group": "oilseed",
+    "unit": "quintal",
+    "grades": ["FAQ", "Grade A", "Local"],
+    "perishability": "low",
+    "typical_shelf_life_days": 240,
+    "transit_loss_pct": 1.0
+  },
+  {
+    "id": "mustard",
+    "name_en": "Mustard",
+    "names": {"hi": "सरसों", "mr": "मोहरी", "pa": "ਸਰ੍ਹੋਂ", "bn": "সরিষা", "te": "ఆవాలు"},
+    "group": "oilseed",
+    "unit": "quintal",
+    "grades": ["FAQ", "Grade A", "Local"],
+    "perishability": "low",
+    "typical_shelf_life_days": 300,
+    "transit_loss_pct": 1.0
+  },
+  {
+    "id": "groundnut",
+    "name_en": "Groundnut",
+    "names": {"hi": "मूंगफली", "mr": "भुईमूग", "pa": "ਮੂੰਗਫਲੀ", "bn": "চিনাবাদাম", "te": "వేరుశనగ"},
+    "group": "oilseed",
+    "unit": "quintal",
+    "grades": ["FAQ", "Grade A", "Local"],
+    "perishability": "low",
+    "typical_shelf_life_days": 180,
+    "transit_loss_pct": 1.5
+  },
+  {
+    "id": "chana",
+    "name_en": "Bengal Gram (Chana)",
+    "names": {"hi": "चना", "mr": "हरभरा", "pa": "ਛੋਲੇ", "bn": "ছোলা", "te": "శనగలు"},
+    "group": "pulse",
+    "unit": "quintal",
+    "grades": ["FAQ", "Grade A", "Local"],
+    "perishability": "low",
+    "typical_shelf_life_days": 300,
+    "transit_loss_pct": 1.0
+  },
+  {
+    "id": "tur",
+    "name_en": "Pigeon Pea (Tur)",
+    "names": {"hi": "अरहर (तूर)", "mr": "तूर", "pa": "ਅਰਹਰ", "bn": "অড়হর", "te": "కందులు"},
+    "group": "pulse",
+    "unit": "quintal",
+    "grades": ["FAQ", "Grade A", "Local"],
+    "perishability": "low",
+    "typical_shelf_life_days": 300,
+    "transit_loss_pct": 1.0
+  },
+  {
+    "id": "cotton",
+    "name_en": "Cotton",
+    "names": {"hi": "कपास", "mr": "कापूस", "pa": "ਨਰਮਾ", "bn": "তুলা", "te": "పత్తి"},
+    "group": "fibre",
+    "unit": "quintal",
+    "grades": ["FAQ", "Grade A", "Local"],
+    "perishability": "low",
+    "typical_shelf_life_days": 365,
+    "transit_loss_pct": 0.8
+  },
+  {
+    "id": "turmeric",
+    "name_en": "Turmeric",
+    "names": {"hi": "हल्दी", "mr": "हळद", "pa": "ਹਲਦੀ", "bn": "হলুদ", "te": "పసుపు"},
+    "group": "spice",
+    "unit": "quintal",
+    "grades": ["FAQ", "Grade A", "Local"],
+    "perishability": "low",
+    "typical_shelf_life_days": 540,
+    "transit_loss_pct": 0.8
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "shree-balaji-traders", "name": "Shree Balaji Traders", "kind": "trader",
+    "district": "Nashik", "state": "Maharashtra", "lat": 20.0, "lon": 73.79,
+    "commodities": ["onion", "potato", "tomato"], "min_lot_quintals": 20.0,
+    "verification": {"gstin_verified": true, "apmc_licence_verified": true, "bank_account_verified": true, "fssai_licence": "11522998000147", "verified_on": "2026-10-14"},
+    "rating": 4.4, "completed_deals": 318, "avg_payment_days": 4, "contact_phone": "+919822011234", "accepts_fpo_lots": true
+  },
+  {
+    "id": "sahyadri-processing", "name": "Sahyadri Agro Processing Pvt Ltd", "kind": "processor",
+    "district": "Nashik", "state": "Maharashtra", "lat": 20.05, "lon": 73.92,
+    "commodities": ["tomato", "onion", "green-chilli"], "min_lot_quintals": 60.0,
+    "verification": {"gstin_verified": true, "apmc_licence_verified": true, "bank_account_verified": true, "fssai_licence": "11519004000215", "verified_on": "2026-11-02"},
+    "rating": 4.7, "completed_deals": 512, "avg_payment_days": 7, "contact_phone": "+919823344556", "accepts_fpo_lots": true
+  },
+  {
+    "id": "deccan-exports", "name": "Deccan Fresh Exports LLP", "kind": "exporter",
+    "district": "Pune", "state": "Maharashtra", "lat": 18.52, "lon": 73.86,
+    "commodities": ["onion", "banana", "turmeric"], "min_lot_quintals": 150.0,
+    "verification": {"gstin_verified": true, "apmc_licence_verified": false, "bank_account_verified": true, "fssai_licence": "11521005000332", "verified_on": "2026-09-28"},
+    "rating": 4.2, "completed_deals": 97, "avg_payment_days": 14, "contact_phone": "+919850123498", "accepts_fpo_lots": true
+  },
+  {
+    "id": "annapurna-retail", "name": "Annapurna Retail Chain", "kind": "retail_chain",
+    "district": "Thane", "state": "Maharashtra", "lat": 19.08, "lon": 73.02,
+    "commodities": ["potato", "onion", "tomato", "banana"], "min_lot_quintals": 40.0,
+    "verification": {"gstin_verified": true, "apmc_licence_verified": true, "bank_account_verified": true, "fssai_licence": "11518008000901", "verified_on": "2026-11-20"},
+    "rating": 4.6, "completed_deals": 744, "avg_payment_days": 10, "contact_phone": "+919769887766", "accepts_fpo_lots": true
+  },
+  {
+    "id": "malwa-oil-mills", "name": "Malwa Oil Mills", "kind": "processor",
+    "district": "Indore", "state": "Madhya Pradesh", "lat": 22.72, "lon": 75.86,
+    "commodities": ["soybean", "groundnut", "mustard"], "min_lot_quintals": 100.0,
+    "verification": {"gstin_verified": true, "apmc_licence_verified": true, "bank_account_verified": true, "fssai_licence": null, "verified_on": "2026-10-05"},
+    "rating": 4.5, "completed_deals": 420, "avg_payment_days": 6, "contact_phone": "+919425011223", "accepts_fpo_lots": true
+  },
+  {
+    "id": "narmada-dal-mill", "name": "Narmada Dal Mill", "kind": "processor",
+    "district": "Ujjain", "state": "Madhya Pradesh", "lat": 23.18, "lon": 75.79,
+    "commodities": ["chana", "tur"], "min_lot_quintals": 80.0,
+    "verification": {"gstin_verified": true, "apmc_licence_verified": false, "bank_account_verified": true, "fssai_licence": null, "verified_on": "2026-08-19"},
+    "rating": 4.0, "completed_deals": 156, "avg_payment_days": 12, "contact_phone": "+919425556677", "accepts_fpo_lots": false
+  },
+  {
+    "id": "vindhya-grain", "name": "Vindhya Grain Company", "kind": "trader",
+    "district": "Bhopal", "state": "Madhya Pradesh", "lat": 23.26, "lon": 77.41,
+    "commodities": ["wheat", "maize", "chana"], "min_lot_quintals": 50.0,
+    "verification": {"gstin_verified": true, "apmc_licence_verified": true, "bank_account_verified": false, "fssai_licence": null, "verified_on": "2026-07-11"},
+    "rating": 3.6, "completed_deals": 88, "avg_payment_days": 21, "contact_phone": "+919425998877", "accepts_fpo_lots": true
+  },
+  {
+    "id": "saurashtra-cotton", "name": "Saurashtra Cotton Ginning", "kind": "processor",
+    "district": "Rajkot", "state": "Gujarat", "lat": 22.3, "lon": 70.8,
+    "commodities": ["cotton", "groundnut"], "min_lot_quintals": 120.0,
+    "verification": {"gstin_verified": true, "apmc_licence_verified": true, "bank_account_verified": true, "fssai_licence": null, "verified_on": "2026-11-08"},
+    "rating": 4.3, "completed_deals": 265, "avg_payment_days": 8, "contact_phone": "+919824112233", "accepts_fpo_lots": true
+  },
+  {
+    "id": "unjha-spice-house", "name": "Unjha Spice House", "kind": "exporter",
+    "district": "Mehsana", "state": "Gujarat", "lat": 23.8, "lon": 72.39,
+    "commodities": ["turmeric", "mustard"], "min_lot_quintals": 90.0,
+    "verification": {"gstin_verified": true, "apmc_licence_verified": true, "bank_account_verified": true, "fssai_licence": "10817006000555", "verified_on": "2026-10-30"},
+    "rating": 4.8, "completed_deals": 391, "avg_payment_days": 9, "contact_phone": "+919825334455", "accepts_fpo_lots": true
+  },
+  {
+    "id": "doab-foods", "name": "Doab Foods Pvt Ltd", "kind": "processor",
+    "district": "Ludhiana", "state": "Punjab", "lat": 30.9, "lon": 75.86,
+    "commodities": ["wheat", "paddy", "maize"], "min_lot_quintals": 200.0,
+    "verification": {"gstin_verified": true, "apmc_licence_verified": true, "bank_account_verified": true, "fssai_licence": "12217009000123", "verified_on": "2026-11-25"},
+    "rating": 4.5, "completed_deals": 602, "avg_payment_days": 5, "contact_phone": "+919815223344", "accepts_fpo_lots": true
+  },
+  {
+    "id": "ganga-agro", "name": "Ganga Agro Commodities", "kind": "trader",
+    "district": "Kanpur Nagar", "state": "Uttar Pradesh", "lat": 26.45, "lon": 80.33,
+    "commodities": ["wheat", "potato", "mustard"], "min_lot_quintals": 60.0,
+    "verification": {"gstin_verified": false, "apmc_licence_verified": true, "bank_account_verified": false, "fssai_licence": null, "verified_on": "2026-06-02"},
+    "rating": 3.2, "completed_deals": 41, "avg_payment_days": 28, "contact_phone": "+919839445566", "accepts_fpo_lots": false
+  },
+  {
+    "id": "kaveri-foods", "name": "Kaveri Foods Bengaluru", "kind": "retail_chain",
+    "district": "Bengaluru Urban", "state": "Karnataka", "lat": 13.03, "lon": 77.55,
+    "commodities": ["tomato", "onion", "green-chilli", "banana"], "min_lot_quintals": 30.0,
+    "verification": {"gstin_verified": true, "apmc_licence_verified": true, "bank_account_verified": true, "fssai_licence": "11219010000777", "verified_on": "2026-11-18"},
+    "rating": 4.6, "completed_deals": 489, "avg_payment_days": 7, "contact_phone": "+919845667788", "accepts_fpo_lots": true
+  },
+  {
+    "id": "telangana-turmeric-board", "name": "Telangana Turmeric Trading Co.", "kind": "trader",
+    "district": "Nizamabad", "state": "Telangana", "lat": 18.67, "lon": 78.09,
+    "commodities": ["turmeric", "maize", "paddy"], "min_lot_quintals": 70.0,
+    "verification": {"gstin_verified": true, "apmc_licence_verified": true, "bank_account_verified": true, "fssai_licence": null, "verified_on": "2026-10-22"},
+    "rating": 4.1, "completed_deals": 203, "avg_payment_days": 11, "contact_phone": "+919848112233", "accepts_fpo_lots": true
+  },
+  {
+    "id": "bengal-rice-mills", "name": "Bengal Rice Mills Co-op", "kind": "fpo",
+    "district": "Purba Bardhaman", "state": "West Bengal", "lat": 23.23, "lon": 87.86,
+    "commodities": ["paddy", "potato"], "min_lot_quintals": 50.0,
+    "verification": {"gstin_verified": true, "apmc_licence_verified": true, "bank_account_verified": true, "fssai_licence": "12818011000444", "verified_on": "2026-11-12"},
+    "rating": 4.4, "completed_deals": 174, "avg_payment_days": 6, "contact_phone": "+919830556677", "accepts_fpo_lots": true
+  }
+]

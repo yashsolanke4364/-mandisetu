@@ -1,0 +1,74 @@
+[
+  {
+    "id": "pool-niphad-onion-01",
+    "fpo_id": "sahyadri-shetkari-fpo",
+    "fpo_name": "Sahyadri Shetkari Producer Company",
+    "commodity_id": "onion",
+    "grade": "Grade A",
+    "hub_market_id": "agrihub-niphad",
+    "hub_village": "Niphad",
+    "hub_lat": 20.0803,
+    "hub_lon": 74.1103,
+    "target_market_id": "vashi",
+    "closes_in_days": 3,
+    "status": "open",
+    "min_lot_quintals": 90.0,
+    "members": [
+      {"farmer_id": "f-kisan-pawar", "display_name": "Kisan Pawar", "village": "Niphad", "quantity_quintals": 14.0, "distance_to_hub_km": 2.0, "joined_days_ago": 5},
+      {"farmer_id": "f-sunita-jadhav", "display_name": "Sunita Jadhav", "village": "Lasalgaon", "quantity_quintals": 9.5, "distance_to_hub_km": 11.0, "joined_days_ago": 5},
+      {"farmer_id": "f-ramesh-shinde", "display_name": "Ramesh Shinde", "village": "Pimpalgaon", "quantity_quintals": 22.0, "distance_to_hub_km": 18.0, "joined_days_ago": 4},
+      {"farmer_id": "f-asha-more", "display_name": "Asha More", "village": "Ozar", "quantity_quintals": 6.0, "distance_to_hub_km": 14.0, "joined_days_ago": 4},
+      {"farmer_id": "f-dattatray-patil", "display_name": "Dattatray Patil", "village": "Chandori", "quantity_quintals": 17.5, "distance_to_hub_km": 7.0, "joined_days_ago": 3},
+      {"farmer_id": "f-vaishali-khot", "display_name": "Vaishali Khot", "village": "Saykheda", "quantity_quintals": 4.5, "distance_to_hub_km": 9.0, "joined_days_ago": 3},
+      {"farmer_id": "f-bapu-gaikwad", "display_name": "Bapu Gaikwad", "village": "Kherwadi", "quantity_quintals": 11.0, "distance_to_hub_km": 6.0, "joined_days_ago": 2},
+      {"farmer_id": "f-nanda-wagh", "display_name": "Nanda Wagh", "village": "Niphad", "quantity_quintals": 8.0, "distance_to_hub_km": 3.0, "joined_days_ago": 2},
+      {"farmer_id": "f-eknath-bhor", "display_name": "Eknath Bhor", "village": "Shirwade", "quantity_quintals": 13.5, "distance_to_hub_km": 12.0, "joined_days_ago": 1},
+      {"farmer_id": "f-manisha-sonawane", "display_name": "Manisha Sonawane", "village": "Vinchur", "quantity_quintals": 5.0, "distance_to_hub_km": 16.0, "joined_days_ago": 1}
+    ]
+  },
+  {
+    "id": "pool-indore-soybean-01",
+    "fpo_id": "malwa-kisan-fpo",
+    "fpo_name": "Malwa Kisan Producer Company",
+    "commodity_id": "soybean",
+    "grade": "FAQ",
+    "hub_market_id": "procurenet-indore",
+    "hub_village": "Betma",
+    "hub_lat": 22.6903,
+    "hub_lon": 75.6056,
+    "target_market_id": "indore",
+    "closes_in_days": 5,
+    "status": "open",
+    "min_lot_quintals": 100.0,
+    "members": [
+      {"farmer_id": "f-govind-verma", "display_name": "Govind Verma", "village": "Betma", "quantity_quintals": 26.0, "distance_to_hub_km": 3.0, "joined_days_ago": 6},
+      {"farmer_id": "f-kalpana-yadav", "display_name": "Kalpana Yadav", "village": "Depalpur", "quantity_quintals": 18.0, "distance_to_hub_km": 15.0, "joined_days_ago": 6},
+      {"farmer_id": "f-mohan-chouhan", "display_name": "Mohan Chouhan", "village": "Sanwer", "quantity_quintals": 31.0, "distance_to_hub_km": 22.0, "joined_days_ago": 5},
+      {"farmer_id": "f-radha-solanki", "display_name": "Radha Solanki", "village": "Hatod", "quantity_quintals": 7.5, "distance_to_hub_km": 11.0, "joined_days_ago": 4},
+      {"farmer_id": "f-jagdish-malviya", "display_name": "Jagdish Malviya", "village": "Betma", "quantity_quintals": 12.0, "distance_to_hub_km": 2.0, "joined_days_ago": 3},
+      {"farmer_id": "f-sarita-patel", "display_name": "Sarita Patel", "village": "Gautampura", "quantity_quintals": 9.0, "distance_to_hub_km": 19.0, "joined_days_ago": 2}
+    ]
+  },
+  {
+    "id": "pool-nizamabad-turmeric-01",
+    "fpo_id": "godavari-rythu-fpo",
+    "fpo_name": "Godavari Rythu Producer Company",
+    "commodity_id": "turmeric",
+    "grade": "FAQ",
+    "hub_market_id": "nizamabad",
+    "hub_village": "Armoor",
+    "hub_lat": 18.7889,
+    "hub_lon": 78.2892,
+    "target_market_id": "nizamabad",
+    "closes_in_days": 2,
+    "status": "open",
+    "min_lot_quintals": 70.0,
+    "members": [
+      {"farmer_id": "f-srinivas-reddy", "display_name": "Srinivas Reddy", "village": "Armoor", "quantity_quintals": 16.0, "distance_to_hub_km": 2.0, "joined_days_ago": 4},
+      {"farmer_id": "f-lakshmi-devi", "display_name": "Lakshmi Devi", "village": "Balkonda", "quantity_quintals": 7.0, "distance_to_hub_km": 13.0, "joined_days_ago": 4},
+      {"farmer_id": "f-venkat-rao", "display_name": "Venkat Rao", "village": "Jakranpally", "quantity_quintals": 21.5, "distance_to_hub_km": 17.0, "joined_days_ago": 3},
+      {"farmer_id": "f-padma-kumari", "display_name": "Padma Kumari", "village": "Mendora", "quantity_quintals": 5.5, "distance_to_hub_km": 9.0, "joined_days_ago": 2},
+      {"farmer_id": "f-ravi-shankar", "display_name": "Ravi Shankar", "village": "Armoor", "quantity_quintals": 10.0, "distance_to_hub_km": 3.0, "joined_days_ago": 1}
+    ]
+  }
+]

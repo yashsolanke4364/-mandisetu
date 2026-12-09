@@ -1,0 +1,28 @@
+{
+  "name": "MandiSetu — Transparent markets for farmers",
+  "short_name": "MandiSetu",
+  "description": "Compare mandi prices after transport and commission, see what you actually take home, and sell together through your FPO.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f7f5",
+  "theme_color": "#10603c",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

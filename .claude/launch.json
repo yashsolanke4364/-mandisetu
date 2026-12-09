@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "mandisetu",
+      "runtimeExecutable": "C:/Users/midnightvenom/AppData/Local/Python/pythoncore-3.15-64/python.exe",
+      "runtimeArgs": ["run.py"],
+      "port": 8000
+    }
+  ]
+}

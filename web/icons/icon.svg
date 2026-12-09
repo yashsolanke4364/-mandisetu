@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MandiSetu">
+  <title>MandiSetu</title>
+  <rect width="512" height="512" rx="96" fill="#10603c"/>
+  <path d="M96 352h320" stroke="#ffffff" stroke-width="26" stroke-linecap="round"/>
+  <path d="M160 352c0-78 43-122 96-122s96 44 96 122" stroke="#ffffff" stroke-width="26" fill="none"/>
+  <path d="M256 230V96" stroke="#ffffff" stroke-width="26" stroke-linecap="round"/>
+  <path d="M256 96c-46 0-70 24-70 58M256 96c46 0 70 24 70 58" stroke="#9ae6b4" stroke-width="26" fill="none" stroke-linecap="round"/>
+  <circle cx="256" cy="400" r="18" fill="#9ae6b4"/>
+</svg>

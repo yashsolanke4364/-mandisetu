@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" data-text-size="normal" data-detail="detailed">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MandiSetu — Transparent markets and collective selling for farmers</title>
+<meta name="description" content="Compare mandi prices after transport and commission, see what you actually take home, and sell together through your FPO.">
+<meta name="theme-color" content="#10603c">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon.svg">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="shell">
+
+  <header class="appbar">
+    <div class="appbar__inner">
+      <div class="brand">
+        <svg class="brand__mark" viewBox="0 0 48 48" role="img" aria-label="MandiSetu">
+          <title>MandiSetu</title>
+          <circle cx="24" cy="24" r="23" fill="#ffffff" opacity="0.14"></circle>
+          <path d="M8 32h32" stroke="#ffffff" stroke-width="3" stroke-linecap="round"></path>
+          <path d="M14 32c0-7 4-11 10-11s10 4 10 11" stroke="#ffffff" stroke-width="3" fill="none"></path>
+          <path d="M24 21V9m0 0c-4 0-6 2-6 5m6-5c4 0 6 2 6 5" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round"></path>
+        </svg>
+        <span class="brand__name">
+          MandiSetu
+          <span class="brand__tag" data-i18n="brand.tagline">Know your real price. Sell together.</span>
+        </span>
+      </div>
+
+      <div class="appbar__tools">
+        <label class="visually-hidden" for="lang-select" data-i18n="a11y.languageLabel">Choose language</label>
+        <select id="lang-select" class="lang-select">
+          <option value="en" lang="en">English</option>
+          <option value="hi" lang="hi">हिन्दी</option>
+          <option value="mr" lang="mr">मराठी</option>
+          <option value="pa" lang="pa">ਪੰਜਾਬੀ</option>
+          <option value="bn" lang="bn">বাংলা</option>
+          <option value="te" lang="te">తెలుగు</option>
+        </select>
+
+        <button type="button" class="tool" id="text-size-btn" aria-pressed="false">
+          <span aria-hidden="true">A<sup>+</sup></span>
+          <span class="visually-hidden" data-i18n="a11y.textSize">Change text size</span>
+        </button>
+
+        <button type="button" class="tool" id="contrast-btn" aria-pressed="false">
+          <span aria-hidden="true">◐</span>
+          <span class="visually-hidden" data-i18n="a11y.contrast">Toggle high contrast</span>
+        </button>
+
+        <button type="button" class="tool" id="theme-btn" aria-pressed="false">
+          <span aria-hidden="true" id="theme-glyph">☾</span>
+          <span class="visually-hidden" data-i18n="a11y.theme">Toggle dark mode</span>
+        </button>
+
+        <button type="button" class="tool" id="detail-btn" aria-pressed="true">
+          <span aria-hidden="true">☰</span>
+          <span id="detail-label" data-i18n="a11y.detailed">Detailed</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="banner" id="data-banner" role="status">
+    <div class="banner__inner">
+      <span aria-hidden="true">⚠</span>
+      <p id="data-banner-text" data-i18n="banner.loading">Checking which price data this deployment is serving…</p>
+    </div>
+  </div>
+
+  <nav class="nav" aria-label="Sections">
+    <div class="nav__inner" role="tablist">
+      <button type="button" class="nav__btn" role="tab" id="tab-compare" aria-controls="panel-compare" aria-selected="true">
+        <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h7M3 12h11M3 18h5"/><path d="m17 8 4 4-4 4"/></svg>
+        <span class="nav__label" data-i18n="nav.compare">Where to sell</span>
+      </button>
+      <button type="button" class="nav__btn" role="tab" id="tab-prices" aria-controls="panel-prices" aria-selected="false" tabindex="-1">
+        <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9m5 10V5m5 14v-7m5 7V8"/></svg>
+        <span class="nav__label" data-i18n="nav.prices">Prices</span>
+      </button>
+      <button type="button" class="nav__btn" role="tab" id="tab-pools" aria-controls="panel-pools" aria-selected="false" tabindex="-1">
+        <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 19a6 6 0 0 1 12 0M15 19a5 5 0 0 1 6-4.6"/></svg>
+        <span class="nav__label" data-i18n="nav.pools">Sell together</span>
+      </button>
+      <button type="button" class="nav__btn" role="tab" id="tab-buyers" aria-controls="panel-buyers" aria-selected="false" tabindex="-1">
+        <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l-1.2 11a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="nav__label" data-i18n="nav.buyers">Buyers</span>
+      </button>
+      <button type="button" class="nav__btn" role="tab" id="tab-orders" aria-controls="panel-orders" aria-selected="false" tabindex="-1">
+        <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8a2 2 0 0 1 2 2v14l-6-3-6 3V6a2 2 0 0 1 2-2z"/><path d="m9.5 11 1.8 1.8 3.2-3.4"/></svg>
+        <span class="nav__label" data-i18n="nav.orders">My lots</span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="main" id="main" tabindex="-1">
+
+    <!-- Announcements for screen readers: every async result reports here. -->
+    <p class="visually-hidden" id="live-polite" role="status" aria-live="polite"></p>
+    <p class="visually-hidden" id="live-assertive" role="alert" aria-live="assertive"></p>
+
+    <!-- ============ Where to sell ============ -->
+    <section class="panel" id="panel-compare" role="tabpanel" aria-labelledby="tab-compare" tabindex="0">
+      <h1 data-i18n="compare.title">What will you actually take home?</h1>
+      <p class="muted" data-i18n="compare.lead">
+        The highest board price is often not the best deal. Enter your lot and MandiSetu
+        subtracts transport, commission, hamali, weighing and weight lost on the way.
+      </p>
+
+      <form class="card" id="compare-form" novalidate>
+        <h2 class="visually-hidden" data-i18n="compare.formTitle">Your lot</h2>
+        <div class="form-grid form-grid--4">
+          <div class="field">
+            <label class="field__label" for="f-commodity" data-i18n="field.commodity">Crop</label>
+            <select class="select" id="f-commodity" name="commodity" required></select>
+            <span class="field__error" id="f-commodity-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="f-grade" data-i18n="field.grade">Grade</label>
+            <select class="select" id="f-grade" name="grade" required></select>
+            <span class="field__hint" data-i18n="field.gradeHint">Grades that markets are quoting today.</span>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="f-quantity" data-i18n="field.quantity">Quantity (quintals)</label>
+            <input class="input" id="f-quantity" name="quantity" type="number" inputmode="decimal"
+                   min="0.1" max="100000" step="0.5" value="45" required
+                   aria-describedby="f-quantity-hint f-quantity-error">
+            <span class="field__hint" id="f-quantity-hint" data-i18n="field.quantityHint">1 quintal = 100 kg.</span>
+            <span class="field__error" id="f-quantity-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="f-origin" data-i18n="field.origin">Your nearest town</label>
+            <select class="select" id="f-origin" name="origin" required aria-describedby="f-origin-hint"></select>
+            <span class="field__hint" id="f-origin-hint">
+              <button type="button" class="btn btn--small btn--ghost" id="use-location-btn" data-i18n="field.useLocation">Use my location</button>
+            </span>
+          </div>
+
+          <div class="field detail-only">
+            <label class="field__label" for="f-distance" data-i18n="field.maxDistance">How far will you travel? (km)</label>
+            <input class="input" id="f-distance" name="distance" type="number" inputmode="numeric"
+                   min="1" max="1500" step="10" value="400">
+          </div>
+
+          <div class="field form-grid__wide">
+            <button type="submit" class="btn btn--primary btn--block" id="compare-submit">
+              <span aria-hidden="true">🔎</span>
+              <span data-i18n="compare.submit">Compare markets</span>
+            </button>
+          </div>
+        </div>
+      </form>
+
+      <div id="compare-results" class="stack"></div>
+    </section>
+
+    <!-- ============ Prices ============ -->
+    <section class="panel" id="panel-prices" role="tabpanel" aria-labelledby="tab-prices" tabindex="0" hidden>
+      <h1 data-i18n="prices.title">Today's published prices</h1>
+      <p class="muted" data-i18n="prices.lead">
+        Every row below is a published market record, shown with its market, grade, unit and date.
+        These are the only figures in MandiSetu that are not calculated.
+      </p>
+
+      <form class="card" id="prices-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label class="field__label" for="p-commodity" data-i18n="field.commodity">Crop</label>
+            <select class="select" id="p-commodity" name="commodity"></select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="p-grade" data-i18n="field.grade">Grade</label>
+            <select class="select" id="p-grade" name="grade"></select>
+          </div>
+        </div>
+      </form>
+
+      <div id="prices-results" class="stack"></div>
+    </section>
+
+    <!-- ============ Sell together ============ -->
+    <section class="panel" id="panel-pools" role="tabpanel" aria-labelledby="tab-pools" tabindex="0" hidden>
+      <h1 data-i18n="pools.title">Sell together, keep more</h1>
+      <p class="muted" data-i18n="pools.lead">
+        One tempo carrying 12 quintals costs far more per quintal than one truck carrying 120.
+        Join a pool and the saving is shared strictly by how much each member brings.
+      </p>
+      <div id="pools-results" class="stack"></div>
+    </section>
+
+    <!-- ============ Buyers ============ -->
+    <section class="panel" id="panel-buyers" role="tabpanel" aria-labelledby="tab-buyers" tabindex="0" hidden>
+      <h1 data-i18n="buyers.title">Buyers and what has been checked</h1>
+      <p class="muted" data-i18n="buyers.lead">
+        MandiSetu does not tell you a buyer is trustworthy. It shows exactly which checks
+        passed and which are still missing, so you can judge for yourself.
+      </p>
+
+      <form class="card" id="buyers-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label class="field__label" for="b-commodity" data-i18n="field.commodity">Crop</label>
+            <select class="select" id="b-commodity" name="commodity"></select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="b-quantity" data-i18n="field.quantity">Quantity (quintals)</label>
+            <input class="input" id="b-quantity" type="number" inputmode="decimal" min="0.1" max="100000" step="0.5" value="45">
+          </div>
+        </div>
+      </form>
+
+      <div id="buyers-results" class="stack"></div>
+    </section>
+
+    <!-- ============ My lots ============ -->
+    <section class="panel" id="panel-orders" role="tabpanel" aria-labelledby="tab-orders" tabindex="0" hidden>
+      <h1 data-i18n="orders.title">My lots</h1>
+      <p class="muted" data-i18n="orders.lead">
+        Every step of a deal is recorded and chained to the step before it, so the history
+        cannot be quietly rewritten. Open a lot to check the chain yourself.
+      </p>
+      <div id="orders-results" class="stack"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <h2 class="small strong" data-i18n="legend.title">How to read the tags on every number</h2>
+      <div class="legend">
+        <div class="legend__item">
+          <span class="chip chip--verified"><span class="chip__glyph" aria-hidden="true">✓</span><span data-i18n="chip.verified">VERIFIED</span></span>
+          <span class="xsmall" data-i18n="legend.verified">A published market record, shown with its market, grade, unit and date.</span>
+        </div>
+        <div class="legend__item">
+          <span class="chip chip--estimate"><span class="chip__glyph" aria-hidden="true">≈</span><span data-i18n="chip.estimate">ESTIMATE</span></span>
+          <span class="xsmall" data-i18n="legend.estimate">Calculated by MandiSetu from a published rate card. Your actual charges can differ.</span>
+        </div>
+        <div class="legend__item">
+          <span class="chip chip--ai"><span class="chip__glyph" aria-hidden="true">✦</span><span data-i18n="chip.ai">AI SUGGESTION</span></span>
+          <span class="xsmall" data-i18n="legend.ai">Written by an AI model from the records above. Guidance, never a promise.</span>
+        </div>
+      </div>
+      <p class="xsmall" id="footer-disclaimer" data-i18n="legend.disclaimer">
+        MandiSetu never presents an estimate or an AI suggestion as a guaranteed outcome.
+        Confirm the rate at the yard before you load.
+      </p>
+      <p class="xsmall muted" id="footer-meta"></p>
+    </div>
+  </footer>
+
+</div>
+
+<dialog id="detail-dialog" aria-labelledby="detail-dialog-title">
+  <div class="dialog__head">
+    <h2 id="detail-dialog-title"></h2>
+    <button type="button" class="btn btn--small btn--ghost" id="detail-dialog-close">
+      <span aria-hidden="true">✕</span>
+      <span class="visually-hidden" data-i18n="a11y.close">Close</span>
+    </button>
+  </div>
+  <div class="dialog__body" id="detail-dialog-body"></div>
+</dialog>
+
+<noscript>
+  <div class="main">
+    <div class="notice notice--warn">
+      <span class="notice__icon" aria-hidden="true">⚠</span>
+      <p>
+        MandiSetu needs JavaScript to compare markets. The API is still usable directly —
+        see <a href="/api/docs">/api/docs</a> for the price board, comparison and pooling endpoints.
+      </p>
+    </div>
+  </div>
+</noscript>
+
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>
